@@ -305,6 +305,15 @@
 .skill-card .icon{grid-row:1 / 3 !important;align-self:start;}
 .skill-card h4{grid-column:2;}
 .skill-card p{grid-column:2;align-self:start;}
+
+/* Skill tag rows */
+.skill-rows{display:flex;flex-direction:column;gap:10px;}
+.skill-row{display:grid;grid-template-columns:260px 1fr;gap:16px;align-items:center;background:var(--panel);border:1px solid var(--panel-border);border-radius:14px;padding:12px 18px;}
+.skill-label{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;}
+.skill-label .icon{width:34px;height:34px;border-radius:10px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:16px;flex:0 0 auto;}
+.skill-tags{display:flex;flex-wrap:wrap;gap:8px;}
+.skill-tags span{font-size:12.5px;font-weight:600;color:var(--muted);background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);padding:5px 11px;border-radius:100px;}
+@media (max-width:700px){.skill-row{grid-template-columns:1fr;gap:10px;}}
 </style>
 </head>
 <body>
@@ -378,13 +387,14 @@
       <div class="kicker">Skills &amp; Expertise</div>
       <h2 class="section-title">What I build with</h2>
     </div>
-    <div class="skills-grid">
-      <div class="skill-card"><div class="icon">🗄️</div><h4>Databases &amp; Query</h4><p>SQL, PostgreSQL, BigQuery, Athena, Timestream — complex queries, window functions, and query optimization.</p></div>
-      <div class="skill-card"><div class="icon">📊</div><h4>BI Tools</h4><p>Power BI (DAX, data modeling), Grafana, OpenSearch.</p></div>
-      <div class="skill-card"><div class="icon">🐍</div><h4>Programming</h4><p>Python automation with pandas &amp; numpy; anomaly detection scripts and validation frameworks.</p></div>
-      <div class="skill-card"><div class="icon">☁️</div><h4>Cloud Engineering</h4><p>AWS (Lambda, Glue, S3), GCP (Data Fusion, BigQuery).</p></div>
-      <div class="skill-card"><div class="icon">🎯</div><h4>AdTech &amp; Attribution</h4><p>Tune, Impact, CJ, Everflow, HubSpot — server-side tracking, UTM &amp; funnel analysis.</p></div>
-      <div class="skill-card"><div class="icon">🤝</div><h4>Stakeholder Management</h4><p>Translating business problems into dashboard-ready solutions and executive reporting strategy.</p></div>
+    <div class="skill-rows">
+      <div class="skill-row"><div class="skill-label"><span class="icon">🗄️</span>Databases &amp; Query</div><div class="skill-tags"><span>SQL</span><span>PostgreSQL</span><span>BigQuery</span><span>Athena</span><span>Timestream</span><span>Window functions</span><span>Query optimization</span></div></div>
+      <div class="skill-row"><div class="skill-label"><span class="icon">📊</span>BI Tools</div><div class="skill-tags"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Data modeling</span><span>Tabular Editor</span><span>Grafana</span><span>OpenSearch</span></div></div>
+      <div class="skill-row"><div class="skill-label"><span class="icon">🤖</span>AI-Assisted BI Development</div><div class="skill-tags"><span>Claude</span><span>AI-assisted data modeling</span><span>DAX with AI</span><span>Faster report building</span></div></div>
+      <div class="skill-row"><div class="skill-label"><span class="icon">🐍</span>Programming</div><div class="skill-tags"><span>Python</span><span>pandas</span><span>NumPy</span><span>Data validation scripts</span></div></div>
+      <div class="skill-row"><div class="skill-label"><span class="icon">☁️</span>Cloud &amp; Data Platforms</div><div class="skill-tags"><span>AWS (Lambda, Glue, S3)</span><span>GCP (Data Fusion, BigQuery)</span><span>Databricks</span></div></div>
+      <div class="skill-row"><div class="skill-label"><span class="icon">🎯</span>AdTech &amp; Attribution</div><div class="skill-tags"><span>Tune</span><span>Impact</span><span>CJ</span><span>Everflow</span><span>HubSpot</span><span>UTM &amp; funnel tracking</span></div></div>
+      <div class="skill-row"><div class="skill-label"><span class="icon">🤝</span>Stakeholder Management</div><div class="skill-tags"><span>Requirements gathering</span><span>Client demos</span><span>Executive reporting</span><span>Mentoring juniors</span></div></div>
     </div>
   </section>
 
@@ -419,6 +429,17 @@
       
       
       
+      <div class="proj-card wide">
+        <div class="proj-media plain">☀️</div>
+        <div class="proj-body">
+          <span class="proj-tag">Solar Energy · Ongoing</span>
+          <h3>Quote-to-Cash Analytics Solution</h3>
+          <p><b>Problem:</b> A solar energy client needed one view of its quote-to-cash process, with sales data in HubSpot and finance data in NetSuite.</p>
+          <p><b>What I do:</b> Build and verify the Power BI data model and reports on a PostgreSQL gold layer, guided by a catalog of 48 KPIs. Set up separate reports by area (e.g. Finance, Executive) with object-level security, automated dataset refresh through the Power BI REST API, and Dev/UAT deployments with version control. I use Claude to speed up modeling, DAX and report building.</p>
+          <div class="tech-tags"><span>Power BI</span><span>DAX</span><span>PostgreSQL</span><span>HubSpot</span><span>NetSuite</span><span>Tabular Editor</span><span>Power BI REST API</span><span>AWS</span><span>Claude</span></div>
+        </div>
+      </div>
+
       <div class="proj-card">
         <div class="proj-media plain">📈</div>
         <div class="proj-body">
